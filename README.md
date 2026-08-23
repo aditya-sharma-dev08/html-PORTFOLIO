@@ -1,2 +1,2 @@
 # html-PORTFOLIO
-First web development project (Portfolio) made using HTML5.
+My personal website showcasing my progress.
