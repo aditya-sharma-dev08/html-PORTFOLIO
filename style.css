@@ -1,0 +1,20 @@
+#header-yellow {
+  color: yellow;
+}
+.custom-nav-link {
+  color: #a6a7b3;
+}
+.custom-nav-link:hover {
+  color: #ffc107;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.gold {
+  color: rgb(204, 176, 16);
+}
+.green {
+  color: greenyellow;
+}
+html {
+  scroll-behavior: smooth;
+}

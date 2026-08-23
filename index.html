@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- HEADER SECTION-->
+    <div id="header" class="container-fluid border-bottom">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg py-3">
+          <div class="container-fluid p-0">
+            <!-- Logo -->
+            <a href="/" class="navbar-brand text-decoration-none me-auto">
+              <span class="fs-4 text-white"
+                >My<span id="header-yellow">Portfolio</span></span
+              >
+            </a>
+
+            <!-- 3-Line Hamburger Button (Mobile Display Only) -->
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Menu -->
+            <div
+              class="collapse navbar-collapse justify-content-end"
+              id="navbarNav"
+            >
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a href="#about" class="nav-link custom-nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#skills" class="nav-link custom-nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#hobbies" class="nav-link custom-nav-link"
+                    >Hobbies</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a href="#projects" class="nav-link custom-nav-link"
+                    >Projects</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a href="#footer" class="nav-link custom-nav-link">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!--Hero-->
+    <div class="container col-xxl-8 px-4 py-5" id="about">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-3">
+          <img
+            src="./assets/images/myself2.0.jpeg"
+            class="d-block mx-lg-auto img-fluid rounded-circle"
+            alt="My Image"
+            loading="lazy"
+            height="200px"
+            width="200px"
+          />
+        </div>
+        <div class="col-lg-9">
+          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+            Hi, I'm <span class="gold">Aditya Sharma</span>.
+          </h1>
+          <p class="lead">
+            First-year B.Tech student and aspiring developer, currently building
+            responsive web apps with HTML, CSS, and Bootstrap while mastering
+            JavaScript and core computer science logic. Passionate about
+            learning in public, problem-solving, and crafting clean, usable
+            digital experiences.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!--skills-->
+    <div class="container px-4 py-5" id="skills">
+      <h2 class="pb-2 border-bottom">Skills</h2>
+      <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+        <div class="col d-flex align-items-center">
+          <div
+            class="icon-square text-body-emphasis pt-1 d-inline-flex align-self-start justify-content-center fs-4 flex-shrink-0 me-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              fill="currentColor"
+              class="bi bi-pc-display-horizontal"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M1.5 0A1.5 1.5 0 0 0 0 1.5v7A1.5 1.5 0 0 0 1.5 10H6v1H1a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-5v-1h4.5A1.5 1.5 0 0 0 16 8.5v-7A1.5 1.5 0 0 0 14.5 0zm0 1h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5M12 12.5a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0m2 0a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0M1.5 12h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M1 14.25a.25.25 0 0 1 .25-.25h5.5a.25.25 0 1 1 0 .5h-5.5a.25.25 0 0 1-.25-.25"
+              />
+            </svg>
+          </div>
+          <div>
+            <h4 class="fs-4 text-body-emphasis">Frontend</h4>
+            <p>HTML5 / CSS3 / Bootstrap 5</p>
+          </div>
+        </div>
+        <div class="col d-flex align-items-center">
+          <div
+            class="icon-square text-body-emphasis pt-1 d-inline-flex align-self-start justify-content-center fs-4 flex-shrink-0 me-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              fill="currentColor"
+              class="bi bi-cpu"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0m-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"
+              />
+            </svg>
+          </div>
+          <div>
+            <h4 class="fs-4 text-body-emphasis">Programming</h4>
+            <p>Java / Object-Oriented Programming</p>
+          </div>
+        </div>
+        <div class="col d-flex align-items-center">
+          <div
+            class="icon-square text-body-emphasis d-inline-flex align-self-start pt-1 justify-content-center fs-4 flex-shrink-0 me-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              fill="currentColor"
+              class="bi bi-list-stars"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5"
+              />
+              <path
+                d="M2.242 2.194a.27.27 0 0 1 .516 0l.162.53c.035.115.14.194.258.194h.551c.259 0 .37.333.164.493l-.468.363a.28.28 0 0 0-.094.3l.173.569c.078.256-.213.462-.423.3l-.417-.324a.27.27 0 0 0-.328 0l-.417.323c-.21.163-.5-.043-.423-.299l.173-.57a.28.28 0 0 0-.094-.299l-.468-.363c-.206-.16-.095-.493.164-.493h.55a.27.27 0 0 0 .259-.194zm0 4a.27.27 0 0 1 .516 0l.162.53c.035.115.14.194.258.194h.551c.259 0 .37.333.164.493l-.468.363a.28.28 0 0 0-.094.3l.173.569c.078.255-.213.462-.423.3l-.417-.324a.27.27 0 0 0-.328 0l-.417.323c-.21.163-.5-.043-.423-.299l.173-.57a.28.28 0 0 0-.094-.299l-.468-.363c-.206-.16-.095-.493.164-.493h.55a.27.27 0 0 0 .259-.194zm0 4a.27.27 0 0 1 .516 0l.162.53c.035.115.14.194.258.194h.551c.259 0 .37.333.164.493l-.468.363a.28.28 0 0 0-.094.3l.173.569c.078.255-.213.462-.423.3l-.417-.324a.27.27 0 0 0-.328 0l-.417.323c-.21.163-.5-.043-.423-.299l.173-.57a.28.28 0 0 0-.094-.299l-.468-.363c-.206-.16-.095-.493.164-.493h.55a.27.27 0 0 0 .259-.194z"
+              />
+            </svg>
+          </div>
+          <div>
+            <h4 class="fs-4 text-body-emphasis">Sports & Soft Skills</h4>
+            <p>Teamwork / Leadership / Physical Fitness</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--hobbies-->
+    <div class="container px-4 pb-3" id="hobbies">
+      <h2 class="pb-2 border-bottom">Hobbies</h2>
+      <div
+        class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5"
+      >
+        <div class="col d-flex align-items-start">
+          <svg
+            class="bi text-body-secondary flex-shrink-0 me-3"
+            width="1.75em"
+            height="1.75em"
+            aria-hidden="true"
+          >
+            <use xlink:href="#bootstrap"></use>
+          </svg>
+          <div>
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Sports:</h3>
+            <p>
+              Playing sports from my school days, actively participated in
+              various inter/intra school competitions in games like Kabaddi,
+              Volleyball and Athletics.
+            </p>
+          </div>
+        </div>
+        <div class="col d-flex align-items-start">
+          <svg
+            class="bi text-body-secondary flex-shrink-0 me-3"
+            width="1.75em"
+            height="1.75em"
+            aria-hidden="true"
+          >
+            <use xlink:href="#cpu-fill"></use>
+          </svg>
+          <div>
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Reading Books:</h3>
+            <p>
+              Love reading books even though I am not a "BOOK ENTHUSIAST" but do
+              love reading both fiction and non-fiction books.
+            </p>
+          </div>
+        </div>
+        <div class="col d-flex align-items-start">
+          <svg
+            class="bi text-body-secondary flex-shrink-0 me-3"
+            width="1.75em"
+            height="1.75em"
+            aria-hidden="true"
+          >
+            <use xlink:href="#calendar3"></use>
+          </svg>
+          <div>
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Music</h3>
+            <p>
+              Literally love listening to every genre of songs present on this
+              entire planet though classical songs are my favv.
+            </p>
+          </div>
+        </div>
+        <div class="col d-flex align-items-start">
+          <svg
+            class="bi text-body-secondary flex-shrink-0 me-3"
+            width="1.75em"
+            height="1.75em"
+            aria-hidden="true"
+          >
+            <use xlink:href="#home"></use>
+          </svg>
+          <div>
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+              Movies & Binge-Watching
+            </h3>
+            <p>
+              My go-to way to unwind when stress hits peak level. I just tune
+              into different movie genres depending on whatever mood I'm in.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--projects-->
+    <!-- Projects Section -->
+    <div class="album py-5" id="projects">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="py-4 mb-4 border-bottom text-center">
+          <h3 class="fw-bold green pb-4">Projects</h3>
+          <p class="text-body-secondary pb-2 fs-5 mb-0">
+            Constantly building hands-on projects as I learn new tools and tech
+            stacks. Here is a look at what I've built so far along my coding
+            journey.
+          </p>
+        </div>
+
+        <!-- Projects Grid (9 Cards) -->
+        <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4"
+        >
+          <!-- Project 1 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project1.png"
+                class="card-img-top"
+                alt="Project 1 "
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Movie Recommendation Project</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  This was the very first project I made using only HTML.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML</span
+                  >
+                </div>
+                <a
+                  href="./public/2.4 Movie Ranking Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project2.png"
+                class="card-img-top"
+                alt="Project 2 "
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">BirthDay Invitation Project</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Second Project made using only HTML, learnt how to add url and
+                  images into html pages.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML</span
+                  >
+                </div>
+                <a
+                  href="./public/3.4 Birthday Invite Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project 3.png"
+                class="card-img-top"
+                alt="Project 3 "
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Profile</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Made personal profile containing multi page webpage for the
+                  very first time.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML</span
+                  >
+                </div>
+                <a
+                  href="./public/profile/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project4.png"
+                class="card-img-top"
+                alt="Project 4 "
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Color Vocab Website</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Very first project made using CSS learn how to change colors
+                  and very basics of CSS.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                </div>
+                <a
+                  href="./public/5.4 Colour Vocab Website/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project5.png"
+                class="card-img-top"
+                alt="Project 5 Thumbnail"
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Meme Project</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Learnt all the basics of CSS and made a page using concepts
+                  like alignment, color, font-family, etc.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                </div>
+                <a
+                  href="./public/6.4 Motivation Meme Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project6.png"
+                class="card-img-top"
+                alt="Project 6 Thumbnail"
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Flag Project</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Made a project focussing on display property of css.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                </div>
+                <a
+                  href="#"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project7.png"
+                class="card-img-top"
+                alt="Project 7 Thumbnail"
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Pricing Cards Project</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Made a project focussing on "flexbox" in css.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                </div>
+                <a
+                  href="./public/8.4+Web+Design+Agency+Project/8.4 Web Design Agency Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/project8.png"
+                class="card-img-top"
+                alt="Project 8 Thumbnail"
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Mondorian Painting</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Used topics like "flexbox" and "grid" in the project.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                </div>
+                <a
+                  href="./public/10.3+Mondrian+Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="./assets/images/landing page.png"
+                class="card-img-top"
+                alt="Project 9 Thumbnail"
+                style="height: 180px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Landing Page</h5>
+                <p class="card-text text-body-secondary flex-grow-1">
+                  Made a completely responsive landing page using concepts of
+                  html, css and bootstrap.
+                </p>
+                <div class="mt-2">
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >HTML5</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >CSS</span
+                  >
+                  <span
+                    class="badge bg-secondary-subtle text-secondary-emphasis"
+                    >BootStrap</span
+                  >
+                </div>
+                <a
+                  href="./public/11.3+TinDog+Project/11.3 TinDog Project/index.html"
+                  target="_blank"
+                  class="text-decoration-none fw-semibold mt-3 d-inline-block"
+                  >View Project &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--footer-->
+    <div class="container-fluid border-top pt-5" id="footer">
+      <footer
+        class="d-flex flex-wrap justify-content-between align-items-center pt-5 my-4"
+      >
+        <p class="col-md-4 mb-0 text-body-secondary">© 2026 Aditya Sharma</p>
+        <a
+          href="/"
+          class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+          aria-label="Bootstrap"
+        >
+          <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg>
+        </a>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex fs-4">
+          <li class="nav-item">
+            <a
+              href="https://www.linkedin.com/in/aditya-sharma-dev10/"
+              class="nav-link px-2 text-body-secondary"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-linkedin"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=aditya.sharma.dev@outlook.com"
+              class="nav-link px-2 text-body-secondary"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-envelope"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"
+                />
+              </svg>
+              </a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://github.com/aditya-sharma-dev08"
+              class="nav-link px-2 text-body-secondary"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-github"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+                />
+              </svg>
+              </a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://x.com/dev_aditya_s"
+              class="nav-link px-2 text-body-secondary"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-twitter-x"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                />
+              </svg>
+              </a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              href="https://www.instagram.com/aditya_sharmaa10/"
+              class="nav-link px-2 text-body-secondary"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-instagram"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                />
+              </svg>
+              </a
+            >
+          </li>
+        </ul>
+      </footer>
+    </div>
+
+    <!-- BOOTSTRAP JS BUNDLE -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
